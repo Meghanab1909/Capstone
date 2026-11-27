@@ -8,8 +8,8 @@
 
 | | |
 |---|---|
-| **Full Project Walkthrough (4–5 min)** | [▶ Watch](https://github.com/Meghanab1909/Capstone/blob/main/brag-raw.mp4) |
-| **Project Demo (45–60 sec)** | [▶ Watch](https://github.com/Meghanab1909/Capstone/blob/main/Final%20Review-Project%20Demo.mp4) |
+| **Full Project Walkthrough (4–5 min)** | [▶ Watch](https://github.com/Meghanab1909/Capstone/blob/main/Project-Walkthrough.mp4) |
+| **Project Demo (45–60 sec)** | [▶ Watch](https://github.com/Meghanab1909/Capstone/blob/main/Project-Demo.mp4) |
 
 > Replace `#` with your actual YouTube/Drive links before submission.
 
